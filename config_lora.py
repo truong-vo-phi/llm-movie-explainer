@@ -34,7 +34,7 @@ class LoraConfiguration:
     """
     # Kích thước rank (r) của ma trận cập nhật. 
     # Tăng lên 16 để mô hình học được nhiều pattern phức tạp hơn.
-    rank_dimension: int = 16
+    rank_dimension: int = 16\
     
     # Hệ số scaling cho LoRA (thường chọn alpha = 2 * r).
     lora_alpha: int = 32
